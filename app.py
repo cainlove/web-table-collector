@@ -857,7 +857,7 @@ class App(tk.Tk):
     def keyword_scan_page(self):
         content = self.keyword.get().strip()
         if not content:
-            messagebox.showwarning('提示', '请输入列表中实际显示的内容，例如：91.92.47.235')
+            messagebox.showwarning('提示', '请输入列表中实际显示的内容，例如：192.0.2.1')
             return
         self.rescan_btn.configure(state='disabled')
         self.log(f'正在按列表内容定位数据行并识别表头：{content}')

@@ -1,0 +1,27 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+storage_state*.json
+browser-profile/
+
+# Generated exports and logs
+*.xlsx
+*.xls
+*.csv
+*.log
+downloads/
+exports/
+
+# Editors and packaging output
+.idea/
+.vscode/
+build/
+dist/
